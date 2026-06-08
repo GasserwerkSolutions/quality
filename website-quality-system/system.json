@@ -1,0 +1,165 @@
+{
+  "name": "Website Quality System",
+  "version": "1.0.0",
+  "description": "Umfassendes Qualitaetssystem fuer Websites — 18 Module, 380 Checkpoints",
+  "language": "de",
+  "created": "2026-02-12",
+  "scoring": {
+    "weights": {
+      "MUST": 3,
+      "SHOULD": 2,
+      "COULD": 1
+    },
+    "certification": {
+      "min_score": 90,
+      "require_all_must": true
+    },
+    "levels": {
+      "platin": { "min_score": 95, "require_all_must": true },
+      "gold": { "min_score": 90, "require_all_must": true },
+      "silber": { "min_score": 80, "require_all_must": false },
+      "bronze": { "min_score": 70, "require_all_must": false }
+    }
+  },
+  "modules": [
+    {
+      "id": "01",
+      "name": "Struktur & Semantik",
+      "slug": "01-struktur-semantik",
+      "description": "HTML5-Grundstruktur, DOCTYPE, Landmarks, Heading-Hierarchie, semantische Elemente",
+      "category": "foundation"
+    },
+    {
+      "id": "02",
+      "name": "Accessibility",
+      "slug": "02-accessibility",
+      "description": "WCAG 2.2 AA komplett, Tastaturnavigation, Screen Reader, ARIA, Farbkontraste",
+      "category": "accessibility"
+    },
+    {
+      "id": "03",
+      "name": "Performance & Core Web Vitals",
+      "slug": "03-performance",
+      "description": "LCP, INP, CLS, Ladezeiten, Ressourcenoptimierung, Caching",
+      "category": "performance"
+    },
+    {
+      "id": "04",
+      "name": "SEO & Auffindbarkeit",
+      "slug": "04-seo",
+      "description": "Meta-Tags, Structured Data, Open Graph, Canonical, Sitemap, robots.txt",
+      "category": "seo"
+    },
+    {
+      "id": "05",
+      "name": "Security & Datensicherheit",
+      "slug": "05-security",
+      "description": "HTTPS, Security Headers, CSP, XSS-Schutz, Cookie-Sicherheit, OWASP",
+      "category": "security"
+    },
+    {
+      "id": "06",
+      "name": "Responsive Design & Mobile",
+      "slug": "06-responsive-design",
+      "description": "Mobile-First, Breakpoints, Touch-Targets, Viewport, Container Queries",
+      "category": "design"
+    },
+    {
+      "id": "07",
+      "name": "Typografie & Lesbarkeit",
+      "slug": "07-typografie",
+      "description": "Schriftgroessen, Zeilenhoehe, Lesebreite, Font-Pairing, Hierarchie",
+      "category": "design"
+    },
+    {
+      "id": "08",
+      "name": "Formulare & Interaktion",
+      "slug": "08-formulare",
+      "description": "Labels, Validierung, Fehlermeldungen, Autofill, Barrierefreiheit",
+      "category": "interaction"
+    },
+    {
+      "id": "09",
+      "name": "Medien & Bilder",
+      "slug": "09-medien-bilder",
+      "description": "Alt-Text, moderne Formate, Lazy Loading, responsive Bilder, SVG",
+      "category": "content"
+    },
+    {
+      "id": "10",
+      "name": "Navigation & Informationsarchitektur",
+      "slug": "10-navigation",
+      "description": "Hauptnavigation, Breadcrumbs, Footer, Sitemap, Suchfunktion",
+      "category": "interaction"
+    },
+    {
+      "id": "11",
+      "name": "Recht & Compliance (DE/EU)",
+      "slug": "11-recht-compliance",
+      "description": "DSGVO, Impressum, Cookie-Consent, BFSG, Urheberrecht, TDDDG",
+      "category": "legal"
+    },
+    {
+      "id": "12",
+      "name": "Content-Qualitaet & UX-Writing",
+      "slug": "12-content-qualitaet",
+      "description": "Lesbarkeit, Textstruktur, Microcopy, Call-to-Action, Tonalitaet",
+      "category": "content"
+    },
+    {
+      "id": "13",
+      "name": "Internationalisierung & Lokalisierung",
+      "slug": "13-internationalisierung",
+      "description": "lang-Attribut, hreflang, UTF-8, Datums-/Zahlenformate, RTL-Support",
+      "category": "foundation"
+    },
+    {
+      "id": "14",
+      "name": "Vertrauen & Branding",
+      "slug": "14-vertrauen-branding",
+      "description": "Favicon, Kontaktdaten, Konsistenz, Social Proof, SSL-Indikator",
+      "category": "brand"
+    },
+    {
+      "id": "15",
+      "name": "Fehlerbehandlung & Robustheit",
+      "slug": "15-fehlerbehandlung",
+      "description": "404-Seiten, Fehlermeldungen, Graceful Degradation, Offline-Fallback",
+      "category": "robustness"
+    },
+    {
+      "id": "16",
+      "name": "Druck & Export",
+      "slug": "16-druck-export",
+      "description": "Print-CSS, URL-Anzeige, Seitenumbrueche, Farbanpassung",
+      "category": "design"
+    },
+    {
+      "id": "17",
+      "name": "Animation & Bewegung",
+      "slug": "17-animation-bewegung",
+      "description": "prefers-reduced-motion, GPU-Animationen, Sinnhaftigkeit, Dauer",
+      "category": "design"
+    },
+    {
+      "id": "18",
+      "name": "Third-Party & Integration",
+      "slug": "18-third-party",
+      "description": "Externe Scripts, SRI, Consent-Pflicht, Performance-Impact, Fonts",
+      "category": "security"
+    }
+  ],
+  "standards": [
+    "WCAG 2.2 (2023)",
+    "Core Web Vitals (2025)",
+    "OWASP Top 10 (2025)",
+    "DSGVO / GDPR",
+    "TDDDG §25 (ehemals TTDSG)",
+    "DDG §5 (ehemals TMG)",
+    "BFSG (2025)",
+    "EN 301 549",
+    "Schema.org",
+    "HTTP/2 & HTTP/3",
+    "RFC 2119"
+  ]
+}

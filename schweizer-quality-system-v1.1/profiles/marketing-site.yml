@@ -1,0 +1,28 @@
+name: marketing-site
+purpose: "KMU Marketing-/Service-Website (Landing + Unterseiten, wenig Interaktion)"
+
+performance_budgets:
+  # Core Web Vitals Ziele (p75)
+  lcp_ms: 2500
+  inp_ms: 200
+  cls: 0.10
+  ttfb_ms: 200
+  fcp_ms: 1800
+
+  # Delivery Budgets (initial, mobile)
+  html_kb_uncompressed_max: 100
+  css_kb_initial_max: 50
+  js_kb_initial_max: 200
+  fonts_requests_max: 2
+  third_party_requests_max: 6
+
+quality_gates:
+  lighthouse_min:
+    performance: 90
+    accessibility: 95
+    best_practices: 95
+    seo: 95
+
+notes:
+  - "Hero-Content muss serverseitig im initialen HTML erscheinen (kein JS-only Render)."
+  - "Third-Party (Maps, Chat, Tracking) erst nach Consent/Interaction laden."

@@ -1,0 +1,28 @@
+:root {
+  /* Durations */
+  --dur-hover: 180ms;
+  --dur-enter: 260ms;
+  --dur-exit: 180ms;
+
+  /* Easings (Material-ish) */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-decelerate: cubic-bezier(0, 0, 0.2, 1);
+  --ease-accelerate: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* Standard interactive transition */
+.interactive {
+  transition:
+    transform var(--dur-hover) var(--ease-standard),
+    opacity var(--dur-hover) var(--ease-standard),
+    box-shadow var(--dur-hover) var(--ease-standard);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
